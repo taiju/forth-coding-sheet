@@ -2,6 +2,9 @@
 
 A minimalist 64×16 Forth block coding sheet designed for paper printing and E-Ink tablets.
 
+## Download
+Pre-built PDFs are available on the [Releases page](https://github.com/taiju/forth-coding-sheet/releases/latest).
+
 ## Sizes
 
 - **A4** (297 × 210 mm)
